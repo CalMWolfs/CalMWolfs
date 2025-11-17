@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi I'm Cal
 
-<!--
-**CalMWolfs/CalMWolfs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Bachelor of Computing Science (Honors) student at UTS, majoring in Cybersecurity and Privacy.
+I'm passionate about backend development, automation and contributing to large open-source projects.
 
-Here are some ideas to get you started:
+## About Me
+- 4,000+ total contributions across open source software
+- Most experienced with **Kotlin**, **Java** and **Python**
+- Strong interest in backend engineering, tooling, CI/CD and clean code
+- Main collaborator on large open source project **SkyHanni**
+- Experienced with GitHub Actions and data processing
+- Quick learner who enjoys taking on challenging problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies & Tools
+
+**Languages:** Kotlin, Java, Python
+
+**Tools:** Git, GitHub Actions, Gradle, IntelliJ IDEA, Bash
+
+**Testing:** JUnit, pytest
+
+## Featured Projects
+- **[SkyHanni](https://github.com/hannibal002/SkyHanni)** – Main contributor; refactoring, feature work, release management  
+- **[NotEnoughUpdates](https://github.com/NotEnoughUpdates/NotEnoughUpdates)** – Bug fixes, new features
+
+## GitHub Stats
+[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=CalMWolfs&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CalMWolfs&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
