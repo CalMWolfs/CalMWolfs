@@ -13,7 +13,7 @@ I'm passionate about backend development, automation and contributing to large o
 
 ## Technologies & Tools
 
-**Languages:** Kotlin, Java, Python
+**Languages:** Kotlin, Java, Python, C++
 
 **Tools:** Git, GitHub Actions, Gradle, IntelliJ IDEA, Bash
 
